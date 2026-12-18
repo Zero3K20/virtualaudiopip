@@ -9,10 +9,10 @@ Abstract:
 #ifndef __SONICSAUDIO_H_
 #define __SONICSAUDIO_H_
 
+#include "kshelper.h"
 #include <portcls.h>
 #include <stdunk.h>
 #include <ksdebug.h>
-#include "kshelper.h"
 
 //=============================================================================
 // Defines
