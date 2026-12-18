@@ -10,3 +10,12 @@ A WDM Virtual Audio Cable/Device
 7. It have Volume control support
 8. It have Peakmeter support
  for sending feedbacks my email is syams_projects@yahoo.com
+
+## Building
+
+The project requires the Windows Driver Kit (WDK) 7.1, including its headers
+and libraries; the Windows SDK alone is not sufficient. The project defaults
+to `C:\WinDDK\7600.16385.1`. If the WDK is installed elsewhere, set the
+`WDKPATH` environment variable to its installation root before starting
+Visual Studio 2019, or pass `/p:WDKPATH=<path>` to MSBuild. Open the solution
+in Visual Studio and retarget it to an installed C++ toolset if prompted.
