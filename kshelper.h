@@ -8,7 +8,10 @@ Abstract:
 #ifndef __KSHELPER_H_
 #define __KSHELPER_H_
 
+#pragma warning(push)
+#pragma warning(disable: 4091)
 #include <portcls.h>
+#pragma warning(pop)
 #include <ksdebug.h>
 
 PWAVEFORMATEX GetWaveFormatEx(IN PKSDATAFORMAT pDataFormat);
