@@ -187,8 +187,10 @@ Return Value:
 
 	DPF_ENTER(("[CAdapterCommon::~CAdapterCommon]"));
 
-    if (m_pHW)
-        delete m_pHW;
+    if (m_pHW) {
+        m_pHW->~CSONICSAudioHW();
+        ExFreePoolWithTag(m_pHW, SONICSAUDIO_POOLTAG);
+    }
 
     if (m_pPortWave)
 	    m_pPortWave->Release();
